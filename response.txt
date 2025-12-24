@@ -1,0 +1,5 @@
+So the user wants to know where CSS is taught in the course.
+
+CSS is actually introduced right after discussing HTML in Video 1 (Installing VS Code & How Websites Work). However, it's worth noting that the video mainly covers installing VS Code and how websites work, but also mentions learning HTML and JavaScript. 
+
+But for detailed CSS lessons, you'll need to head over to Video 2 (Your First HTML Website), where you'll learn about creating your first HTML website using CSS. The relevant timestamp is around 0:51 - 0:52 seconds into the video.
